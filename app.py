@@ -71,7 +71,7 @@ def generate_reply(sender_id: str, user_text: str) -> str:
 
     try:
         response = gemini_client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=list(history),
             config=types.GenerateContentConfig(
                 system_instruction=SYSTEM_INSTRUCTION,
